@@ -1,3 +1,9 @@
+void main() {
+  var compte = Compte('123456');
+  compte.depot(150.0);
+  print('Solde: ${compte.solde}');
+}
+
 class Compte {
   final String numeroCompte;
   double _solde;

@@ -1,3 +1,15 @@
+void main() {
+  var serveur = ServeurAPI();
+  var base = BaseDeDonnees();
+  
+  List<Connectable> services = [serveur, base];
+  
+  for (var service in services) {
+    service.connecter('Admin');
+    service.deconnecter();
+  }
+}
+
 class Connectable {
   void connecter(String utilisateur) {}
   void deconnecter() {}

@@ -1,3 +1,15 @@
+void main() {
+  List<Media> catalogue = [];
+  
+  catalogue.add(Livre('1984', 'George Orwell'));
+  catalogue.add(Livre('Le Petit Prince', 'Antoine de Saint-Exupéry'));
+  catalogue.add(Film('Inception', 148));
+  catalogue.add(Film('Interstellar', 169));
+  
+  for (var media in catalogue) {
+    media.afficherType();
+  }
+}
 class Media {
   final String titre;
   

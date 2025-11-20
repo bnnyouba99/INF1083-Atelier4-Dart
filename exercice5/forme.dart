@@ -1,3 +1,15 @@
+import 'dart:math';
+
+void main() {
+  var cercle = Cercle(5.0);
+  var rectangle = Rectangle(4.0, 6.0);
+  
+  cercle.afficherMessage();
+  print('Aire du cercle: ${cercle.calculerAire()}');
+  
+  rectangle.afficherMessage();
+  print('Aire du rectangle: ${rectangle.calculerAire()}');
+}
 abstract class Forme {
   double calculerAire();
   
@@ -5,7 +17,7 @@ abstract class Forme {
     print('Calcul de l\'aire...');
   }
 }
-import 'dart:math';
+
 
 class Cercle extends Forme {
   final double rayon;

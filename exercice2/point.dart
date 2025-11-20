@@ -1,3 +1,9 @@
+void main() {
+  var pt = Point(2, 5);
+  pt.display();
+  pt.move(-1, 3);
+  pt.display();
+}
 class Point {
   double _x;
   double _y;

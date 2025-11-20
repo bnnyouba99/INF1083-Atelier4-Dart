@@ -15,4 +15,5 @@ void main() {
 
   livre1.afficherInfos();
   livre2.afficherInfos();
+  Livre.afficherTotalLivres();
 }
